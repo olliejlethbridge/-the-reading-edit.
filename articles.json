@@ -304,5 +304,38 @@
     "url": "https://www.vanityfair.com/style/1999/03/sammy-davis-kim-novak-dating",
     "subject": "Sammy Davis Jr.",
     "added_on": "2026-11-28"
+  },
+  {
+    "id": "daily-20261129-1",
+    "title": "The Human Antivenom Project",
+    "publication": "Outside",
+    "date": "May 16, 2019",
+    "minutes": 20,
+    "description": "A Wisconsin mechanic deliberately endured hundreds of venomous snakebites to make himself resistant to lethal toxins. Then a scientist discovered him online—and the improbable experiment took a startling turn.",
+    "url": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/snakebite-antivenom-tim-friede",
+    "subject": "Tim Friede",
+    "added_on": "2026-11-29"
+  },
+  {
+    "id": "daily-20261129-2",
+    "title": "Stanley Meets Livingstone",
+    "publication": "Smithsonian Magazine",
+    "date": "October 2003",
+    "minutes": 25,
+    "description": "A swaggering American journalist sets out across nineteenth-century Africa to find the missing David Livingstone. An absorbing tale of obsession, hardship, pride and one of history's most famous meetings.",
+    "url": "https://www.smithsonianmag.com/history/stanley-meets-livingstone-91118102/",
+    "subject": "Henry Morton Stanley and David Livingstone",
+    "added_on": "2026-11-29"
+  },
+  {
+    "id": "daily-20261129-3",
+    "title": "African Dreamer",
+    "publication": "Vanity Fair",
+    "date": "November 1996",
+    "minutes": 25,
+    "description": "A vivid contemporary portrait of photographer and adventurer Peter Beard, living between the African wilderness, nightclub glamour, debt and magnificent recklessness.",
+    "url": "https://archive.vanityfair.com/article/1996/11/african-dreamer",
+    "subject": "Peter Beard",
+    "added_on": "2026-11-29"
   }
 ]
