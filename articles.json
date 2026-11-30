@@ -337,5 +337,38 @@
     "url": "https://archive.vanityfair.com/article/1996/11/african-dreamer",
     "subject": "Peter Beard",
     "added_on": "2026-11-29"
+  },
+  {
+    "id": "daily-20261130-1",
+    "title": "Alexandra David-Néel, the first European woman to see Lhasa",
+    "publication": "The Guardian",
+    "date": "June 14, 2020",
+    "minutes": 6,
+    "description": "Anarchist, opera singer, scholar and adventurer, she disguised herself to enter Tibet, travelled well into old age and renewed her passport at 100. A short but irresistible introduction to a singular life.",
+    "url": "https://www.theguardian.com/travel/2020/jun/14/explorer-alexandra-david-neel-first-western-woman-lhasa-tibet",
+    "subject": "Alexandra David-Néel",
+    "added_on": "2026-11-30"
+  },
+  {
+    "id": "daily-20261130-2",
+    "title": "Robert Harrison's Scandalous Confidential Magazine",
+    "publication": "Vanity Fair",
+    "date": "April 2003",
+    "minutes": 21,
+    "description": "The slick, cheerful scandal merchant who built a Hollywood gossip empire, made enemies of the biggest stars and helped invent the modern celebrity exposé.",
+    "url": "https://www.vanityfair.com/hollywood/2003/04/robert-harrison-confidential-magazine",
+    "subject": "Robert Harrison",
+    "added_on": "2026-11-30"
+  },
+  {
+    "id": "daily-20261130-3",
+    "title": "The ‘Air-minded’ Socialite",
+    "publication": "Smithsonian Air & Space",
+    "date": "June 19, 2019",
+    "minutes": 7,
+    "description": "At 44, after three marriages and a wildly eventful life, the daughter of General Motors' founder set out on an audacious 12,000-mile flying adventure in a Lockheed Vega.",
+    "url": "https://www.smithsonianmag.com/air-space-magazine/margery-durant-post-180971668/",
+    "subject": "Margery Durant",
+    "added_on": "2026-11-30"
   }
 ]
