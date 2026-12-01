@@ -370,5 +370,38 @@
     "url": "https://www.smithsonianmag.com/air-space-magazine/margery-durant-post-180971668/",
     "subject": "Margery Durant",
     "added_on": "2026-11-30"
+  },
+  {
+    "id": "daily-20261201-1",
+    "title": "The Forgotten American Explorer Who Discovered Huge Parts of Antarctica",
+    "publication": "Smithsonian Magazine",
+    "date": "March 2020",
+    "minutes": 14,
+    "description": "In the nineteenth century, an exacting and controversial naval commander led a round-the-world expedition that helped establish Antarctica's continental dimensions—an extraordinary voyage overshadowed by its leader's reputation.",
+    "url": "https://www.smithsonianmag.com/science-nature/charles-wilkes-antarctica-explorer-180974432/",
+    "subject": "Charles Wilkes",
+    "added_on": "2026-12-01"
+  },
+  {
+    "id": "daily-20261201-2",
+    "title": "The Cult of Diana",
+    "publication": "Vanity Fair",
+    "date": "November 1993",
+    "minutes": 20,
+    "description": "The fabulously eccentric arbiter of taste whose wit, theatrical imagination and larger-than-life pronouncements created an enduring legend.",
+    "url": "https://www.vanityfair.com/culture/1993/11/diana-vreeland-199311",
+    "subject": "Diana Vreeland",
+    "added_on": "2026-12-01"
+  },
+  {
+    "id": "daily-20261201-3",
+    "title": "The Rockefeller and the Ballet Boys",
+    "publication": "Vanity Fair",
+    "date": "February 1987",
+    "minutes": 26,
+    "description": "The flamboyant ballet impresario and his fabulous social world, culminating in a spectacular Biarritz masked ball and extraordinary artistic intrigues.",
+    "url": "https://www.vanityfair.com/magazine/1987/02/dunne198702",
+    "subject": "George de Cuevas",
+    "added_on": "2026-12-01"
   }
 ]
