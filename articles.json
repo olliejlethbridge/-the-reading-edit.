@@ -403,5 +403,38 @@
     "url": "https://www.vanityfair.com/magazine/1987/02/dunne198702",
     "subject": "George de Cuevas",
     "added_on": "2026-12-01"
+  },
+  {
+    "id": "daily-20261202-1",
+    "title": "Anjelica Huston on Her Father, John Huston: 'He Was Extremely Well-Endowed'",
+    "publication": "Vanity Fair",
+    "date": "November 2013",
+    "minutes": 14,
+    "description": "Anjelica Huston remembers her swashbuckling filmmaker father, an audacious gambler and irresistible storyteller, and the extraordinary world of her Irish childhood.",
+    "url": "https://www.vanityfair.com/hollywood/2013/11/anjelica-huston-father-memoir",
+    "subject": "John Huston",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "daily-20261202-2",
+    "title": "The Struggle of John F. Kennedy Jr., American Prince",
+    "publication": "Vanity Fair",
+    "date": "July 2019",
+    "minutes": 27,
+    "description": "A revealing account of the charming, restless Kennedy heir, his magazine ambitions, complicated private life and the immense expectations of an American dynasty.",
+    "url": "https://www.vanityfair.com/news/2019/07/inside-the-struggle-of-john-f-kennedy-jr-american-prince",
+    "subject": "John F. Kennedy Jr.",
+    "added_on": "2026-12-02"
+  },
+  {
+    "id": "daily-20261202-3",
+    "title": "Madame Claude and Her High-Profile Client List",
+    "publication": "Vanity Fair",
+    "date": "September 2014",
+    "minutes": 20,
+    "description": "A journey into the shadowy, high-society world of a Parisian fixer whose astonishing circle reportedly included politicians, tycoons and international playboys.",
+    "url": "https://www.vanityfair.com/style/society/2014/09/madame-claude-paris-prostitution",
+    "subject": "Madame Claude",
+    "added_on": "2026-12-02"
   }
 ]
