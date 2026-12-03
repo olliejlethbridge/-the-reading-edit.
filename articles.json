@@ -436,5 +436,38 @@
     "url": "https://www.vanityfair.com/style/society/2014/09/madame-claude-paris-prostitution",
     "subject": "Madame Claude",
     "added_on": "2026-12-02"
+  },
+  {
+    "id": "daily-20261203-1",
+    "title": "The Heiress and the Hairdresser",
+    "publication": "Vanity Fair",
+    "date": "March 2001",
+    "minutes": 25,
+    "description": "The irrepressible Johnson & Johnson heiress and her astonishing romantic life, extravagant parties and determination to do exactly as she pleased.",
+    "url": "https://archive.vanityfair.com/article/2001/3/the-heiress-and-the-hairdresser",
+    "subject": "Libet Johnson",
+    "added_on": "2026-12-03"
+  },
+  {
+    "id": "daily-20261203-2",
+    "title": "Private Camelot",
+    "publication": "Vanity Fair",
+    "date": "May 2004",
+    "minutes": 28,
+    "description": "Behind the Kennedy White House's gleaming public image: Jackie's intimate dinners, cultural ambitions, private tensions and remarkable social world.",
+    "url": "https://www.vanityfair.com/news/2004/05/jackie-kennedy-200405",
+    "subject": "Jacqueline Kennedy",
+    "added_on": "2026-12-03"
+  },
+  {
+    "id": "daily-20261203-3",
+    "title": "The Last Onassis",
+    "publication": "Vanity Fair",
+    "date": "May 2005",
+    "minutes": 25,
+    "description": "Inside the life of the reserved young heiress to an extraordinary shipping fortune and the turbulent family story behind the last Onassis name.",
+    "url": "https://www.vanityfair.com/news/2005/05/athina200505",
+    "subject": "Athina Onassis",
+    "added_on": "2026-12-03"
   }
 ]
