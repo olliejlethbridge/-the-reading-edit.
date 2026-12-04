@@ -469,5 +469,16 @@
     "url": "https://www.vanityfair.com/news/2005/05/athina200505",
     "subject": "Athina Onassis",
     "added_on": "2026-12-03"
+  },
+  {
+    "id": "daily-20261204-1",
+    "title": "The Jockey and the Showman",
+    "publication": "Vanity Fair",
+    "date": "January 2009",
+    "minutes": 23,
+    "description": "A richly anecdotal journey through a glamorous postwar circle of artists, collectors, gamblers, writers and Hollywood personalities in Paris.",
+    "url": "https://www.vanityfair.com/news/2009/01/pearson200901",
+    "subject": "John Huston and the Paris art world",
+    "added_on": "2026-12-04"
   }
 ]
