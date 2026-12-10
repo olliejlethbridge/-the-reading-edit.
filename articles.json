@@ -480,5 +480,27 @@
     "url": "https://www.vanityfair.com/news/2009/01/pearson200901",
     "subject": "John Huston and the Paris art world",
     "added_on": "2026-12-04"
+  },
+  {
+    "id": "daily-20261210-1",
+    "title": "A Tale of Shipwreck, Mutiny, and Murder (excerpt from The Wager)",
+    "publication": "The New Yorker",
+    "date": "February 28, 2023",
+    "minutes": 25,
+    "description": "A vividly written excerpt by David Grann reconstructing the 1741 wreck of His Majesty’s Ship Wager off Patagonia: typhoons, scurvy, marooning, mutiny, cannibalism, and the later English court-martial battle over competing accounts. Grann’s archival sleuthing and scene-driven prose animate a desperate cast of characters and a high-stakes struggle over who gets to tell history.",
+    "url": "https://www.newyorker.com/books/page-turner/the-wager-david-grann-book-excerpt",
+    "subject": "The Wager (shipwreck, mutiny, survival)",
+    "added_on": "2026-12-10"
+  },
+  {
+    "id": "daily-20261210-2",
+    "title": "The Sinking of the Bounty",
+    "publication": "The Atavist Magazine",
+    "date": "February 2013 (published as Atavist longform)",
+    "minutes": 45,
+    "description": "Matthew Shaer’s long, immersive account of the 2012 sinking of the replica tall ship Bounty during Hurricane Sandy and the harrowing rescue and aftermath. The piece threads technical seamanship, human error, vivid on-deck scenes and the emotional fallout for survivors and families — a contemporary maritime disaster told with forensic reporting and cinematic detail.",
+    "url": "https://magazine.atavist.com/2013/the-sinking-of-the-bounty",
+    "subject": "Shipwreck, modern maritime disaster, survival",
+    "added_on": "2026-12-10"
   }
 ]
